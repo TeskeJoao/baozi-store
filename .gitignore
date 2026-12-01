@@ -7,3 +7,5 @@ data/
 .settings/
 .project
 .classpath
+.tools/
+executar.log

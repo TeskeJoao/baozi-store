@@ -22,6 +22,9 @@ src/main/java/com/baozistore
 ```
 
 ## Como executar
+**Windows (sem instalar nada):** dê dois cliques em `executar.bat`. Na primeira vez ele baixa um JDK 17 portátil e o Maven para a pasta `.tools` e sobe a API.
+
+**Com Maven instalado:**
 ```bash
 mvn spring-boot:run
 ```
